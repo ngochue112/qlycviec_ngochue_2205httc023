@@ -1,0 +1,57 @@
+/* Đảm bảo body và html chiếm toàn bộ chiều cao */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+/* Sidebar luôn kéo dài */
+.min-vh-100 {
+  min-height: 100vh !important;
+}
+
+/* Main content chiếm phần còn lại */
+.flex-grow-1.d-flex.flex-column {
+  height: 100%;
+}
+
+/* Container trong main content */
+.container.flex-grow-1 {
+  flex: 1;
+}
+
+/* List group item */
+.list-group-item {
+  transition: background 0.2s;
+}
+.list-group-item:hover {
+  background-color: rgba(255,255,255,0.1) !important;
+}
+
+/* Avatar */
+.rounded-circle {
+  object-fit: cover;
+  border: 3px solid rgba(255,255,255,0.3);
+}
+
+/* AVATAR CĂN GIỮA TRONG KHUNG */
+.card-body.d-flex.flex-column.justify-content-center.align-items-center {
+  min-height: 350px;
+}
+
+.rounded-circle.img-fluid {
+  max-width: 160px;
+  height: 160px;
+}
+
+/* Responsive: mobile */
+@media (max-width: 768px) {
+  .card-body.d-flex.flex-column.justify-content-center.align-items-center {
+    min-height: auto;
+    padding: 2rem 1rem;
+  }
+  
+  .rounded-circle.img-fluid {
+    width: 120px !important;
+    height: 120px !important;
+  }
+}
